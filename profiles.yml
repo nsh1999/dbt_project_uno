@@ -1,0 +1,12 @@
+sde_dbt_tutorial:
+  outputs:
+    dev:
+      dbname: dbt
+      host: localhost
+      pass: dbt
+      port: 5432
+      schema: dbt
+      threads: 2
+      type: postgres
+      user: dbt
+  target: dev
